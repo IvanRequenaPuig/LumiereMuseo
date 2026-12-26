@@ -1,0 +1,38 @@
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumiere — A Museum of Light</title>
+<meta name="description" content="Walk through Lumiere, a museum of art: climb the grand staircase, cross the Gallery, step through a painting into the Antiquities Room and stay while the lights go down. Exhibition: Golden Hours, until 1 March.">
+<meta property="og:title" content="Lumiere — A Museum of Light">
+<meta property="og:description" content="A museum of art to walk through, from Antiquity to the 19th century. Scroll to enter.">
+<meta property="og:image" content="https://madebysourasith-sudo.github.io/musee-lumiere/cover.jpg?v=50">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1350">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://madebysourasith-sudo.github.io/musee-lumiere/cover.jpg?v=50">
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#0d0908}
+  #cover{position:fixed;inset:0;background:#0d0908 url(https://madebysourasith-sudo.github.io/musee-lumiere/cover.jpg?v=50) center/cover no-repeat;transition:opacity 1.2s ease}
+  #cover.off{opacity:0;pointer-events:none}
+  #site{position:fixed;inset:0;width:100%;height:100%;border:0;display:block;background:transparent}
+  #poster{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:5}
+</style>
+</head>
+<body>
+<div id="cover" aria-hidden="true"></div>
+<img id="poster" src="https://madebysourasith-sudo.github.io/musee-lumiere/poster-50.jpg" alt="" hidden="">
+<iframe id="site" title="Lumiere — A Museum of Light" src="https://madebysourasith-sudo.github.io/musee-lumiere/?v=50" allow="autoplay; fullscreen; accelerometer; gyroscope; clipboard-write" allowfullscreen=""></iframe>
+<script>
+  var f = document.getElementById('site'), c = document.getElementById('cover');
+  if (navigator.webdriver) {
+    document.getElementById('poster').hidden = false;
+    f.style.visibility = 'hidden';
+  }
+  f.style.opacity = 0;
+  f.addEventListener('load', function () {
+    try { f.focus(); } catch (e) {}
+    setTimeout(function () { f.style.transition = 'opacity 1.2s ease'; f.style.opacity = 1; c.classList.add('off'); }, 2500);
+  });
+</script>
+
+</body></html>

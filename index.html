@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumiere — Museo de Arte</title>
+<meta name="description" content="Lumiere, Museo de Arte: la Gran Escalera, la Sala de Antigüedades y la Galería de pinturas. Entradas online, apertura nocturna los jueves.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,200;0,300;0,400;1,300&family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/main.css">
+<script>try { if (window.self !== window.top) document.documentElement.classList.add('framed'); } catch(e){ document.documentElement.classList.add('framed'); }</script>
+<style>.doors{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.6vw,40px);margin-top:clamp(48px,8vh,96px)}.door{display:block;color:inherit;text-decoration:none}.door .ph{display:block;aspect-ratio:4/5;overflow:hidden;background:#0c0a0d}.door .ph img{width:100%;height:100%;object-fit:cover;display:block}.door .dlb{display:flex;justify-content:space-between;margin-top:18px;font:500 13px/1 var(--sans);color:var(--tx2)}.door h3{font:300 clamp(26px,2.3vw,38px)/1.05 var(--serif);letter-spacing:-.02em;margin-top:10px;transition:color .4s ease}.door p{color:var(--tx2);font-size:14px;line-height:1.55;margin-top:10px;max-width:34ch}.door:hover h3,.door:focus-visible h3{color:#f3d6a2}.door:focus-visible{outline:none}.door:focus-visible .ph{outline:1px solid rgba(243,214,162,.6);outline-offset:4px}@media (max-width:767px){.doors{grid-template-columns:1fr;gap:48px}}</style>
+<style>.nav-c{display:none}html[data-h] .nav{align-items:center;padding-top:22px}html[data-h] .nav .mark{padding-top:0}html[data-h] .nav-c{display:flex;position:absolute;left:50%;top:33px;translate:-50% 0;align-items:center;gap:14px;margin:0;font:400 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;opacity:.74;white-space:nowrap;transition:opacity .5s ease}html[data-h] .nav-c i{width:4px;height:4px;border-radius:50%;background:#e8c98f;box-shadow:0 0 10px rgba(232,201,143,.8)}html[data-h] .nav.ink .nav-c,html[data-h] .nav.away .nav-c{opacity:0}@media (max-width:1080px){html[data-h] .nav-c{display:none}}html[data-h] .ttl{max-width:330px}html[data-h] .ttl small{display:flex;align-items:center;gap:14px}html[data-h] .ttl small::before{content:'';width:28px;height:1px;background:#e8c98f;opacity:.9}html[data-h] .ttl em{font:300 clamp(42px,4vw,62px)/.98 var(--serif);letter-spacing:-.025em;margin-bottom:20px}html[data-h] .ttl em .ln{display:block;font:inherit;opacity:1;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}html[data-h] .ttl em .ln>span{display:block;font:inherit;opacity:1;animation:v49up 1.5s cubic-bezier(.16,.8,.2,1) both}html[data-h] .ttl em .ln:nth-child(2)>span{animation-delay:.13s}html[data-h] .ttl em .ln:nth-child(3)>span{animation-delay:.26s}html[data-h] .ttl em .w{display:inline;font:inherit;font-style:italic;opacity:1;color:#f1dcb2}html[data-h] .ttl .sub{max-width:30ch;font-size:15px;animation:v49fade 1.4s .5s ease backwards}html[data-h] .ttl small{animation:v49fade 1.4s .1s ease backwards}html[data-h] .ttl .scue{display:flex;align-items:center;gap:14px;margin-top:34px;animation:v49fade 1.4s .8s ease backwards}html[data-h] .ttl .scue::after{content:none}html[data-h] .ttl .scue .drop{position:relative;width:1px;height:38px;background:rgba(244,236,222,.28);overflow:hidden;opacity:1}html[data-h] .ttl .scue .drop::after{content:'';position:absolute;left:-1px;top:-10px;width:3px;height:10px;border-radius:2px;background:#f1dcb2;animation:v49drop 2.8s cubic-bezier(.45,0,.3,1) infinite}html[data-h] .open{animation:v49fade 1.6s .45s ease backwards}@media (min-width:1081px){html[data-h] .open .today{display:none}}.exf{display:none}@keyframes v49up{from{transform:translateY(104%)}to{transform:none}}@keyframes v49fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@keyframes v49drop{0%{transform:translateY(0);opacity:0}15%{opacity:1}80%{opacity:1}100%{transform:translateY(48px);opacity:0}}html[data-h="a"] .open{max-width:300px}html[data-h="a"] .exf{display:block;width:clamp(190px,15vw,236px);margin:0 0 20px auto;padding:7px;background:linear-gradient(135deg,#8a6a35,#e6c98a 30%,#9c7a3e 55%,#d9b873 80%,#7a5a2a);box-shadow:0 18px 40px rgba(6,6,14,.55),inset 0 0 0 1px rgba(255,240,200,.35)}html[data-h="a"] .exf img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;box-shadow:inset 0 0 0 1px rgba(0,0,0,.4)}html[data-h="a"] .open small{margin-bottom:12px}html[data-h="b"] .open{max-width:290px;padding:12px 12px 16px;background:linear-gradient(155deg,rgba(255,255,255,.2),rgba(255,255,255,.06) 42%,rgba(255,255,255,.1));-webkit-backdrop-filter:blur(24px) saturate(1.5);backdrop-filter:blur(24px) saturate(1.5);border:1px solid rgba(255,255,255,.26);border-radius:20px;box-shadow:0 28px 60px rgba(4,6,22,.32),inset 0 1px 0 rgba(255,255,255,.4),inset 0 -1px 0 rgba(255,255,255,.08);text-shadow:0 1px 12px rgba(6,8,24,.35)}html[data-h="b"] .exf{display:block;margin:0 0 16px;border-radius:12px;overflow:hidden;box-shadow:0 8px 22px rgba(4,6,22,.3)}html[data-h="b"] .exf img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}html[data-h="b"] .open small,html[data-h="b"] .open b,html[data-h="b"] .open span,html[data-h="b"] .open .today{padding:0 8px}html[data-h="b"] .open small{margin-bottom:10px}html[data-h="b"] .open b{font-size:clamp(28px,2.3vw,34px);margin-bottom:8px}html[data-h="b"] .open .pill.solid{display:flex;width:calc(100% - 8px);margin:18px 4px 0;height:46px;border-radius:999px;box-shadow:0 6px 18px rgba(4,6,22,.25)}@media (max-width:700px){html[data-h] .exf{display:none}html[data-h="b"] .open{padding:16px 18px 18px}}@media (prefers-reduced-motion:reduce){html[data-h] .ttl *,html[data-h] .open{animation:none!important}}</style>
+<script>(function(){ var h = new URLSearchParams(location.search).get('h'); document.documentElement.dataset.h = (h === 'a' || h === 'off') ? h : 'b'; if (h === 'off') delete document.documentElement.dataset.h; })();
+addEventListener('DOMContentLoaded', function(){ var t = document.getElementById('today'), n = document.getElementById('todayN'); if (!t || !n) return; var c = function(){ n.textContent = t.textContent; }; c(); new MutationObserver(c).observe(t, { childList:true, characterData:true, subtree:true }); });</script>
+<style>.brand{display:inline-flex;align-items:center;gap:16px;text-decoration:none;color:inherit}.brand .lg,.brand .rl{display:none}.brand .wm{display:flex;flex-direction:column;align-items:flex-start}.brand .wm small{display:none}.menu-b .mb-alt{display:none}html[data-logo] .nav .mark.brand{letter-spacing:0;padding-top:0;font:inherit;text-transform:none}html[data-logo] .brand .wm b{font:300 17px/1 var(--serif);letter-spacing:.5em;text-transform:uppercase;margin-right:-.5em}html[data-logo] .brand .rl{display:flex;align-items:center;gap:6px;width:100%;margin:8px 0 7px}html[data-logo] .brand .rl::before,html[data-logo] .brand .rl::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,rgba(232,196,128,0),#e6c27e)}html[data-logo] .brand .rl::after{background:linear-gradient(90deg,#e6c27e,rgba(232,196,128,0))}html[data-logo] .brand .rl em{width:4px;height:4px;rotate:45deg;background:linear-gradient(135deg,#f7e0a8,#b98a3e)}html[data-logo] .brand .wm small{display:block;font:400 9px/1 var(--sans);letter-spacing:.42em;text-transform:uppercase;opacity:.7;margin-right:-.42em;align-self:center}html[data-logo] .brand svg{display:block;overflow:visible;filter:drop-shadow(0 1px 6px rgba(4,6,20,.35))}html[data-logo="a"] .brand .lgA{display:block;width:56px;height:47px}html[data-logo="b"] .brand .lgB{display:block;width:50px;height:50px}html[data-logo="c"] .brand .lgC{display:block;width:40px;height:50px}html[data-logo="a"] .menu-b svg:not(.mb-alt){display:none}html[data-logo="a"] .menu-b .mb-alt{display:block}.brand .sh{transform:translateX(0);animation:v50sheen 2.6s 1.1s cubic-bezier(.45,.05,.3,1) both}html.brand-lit .brand .sh{animation:none;transform:translateX(110px)}html.brand-lit .brand:hover .sh,html.brand-lit .brand:focus-visible .sh{animation:v50sheen2 2.2s cubic-bezier(.45,.05,.3,1) both}@keyframes v50sheen{from{transform:translateX(0)}to{transform:translateX(110px)}}@keyframes v50sheen2{from{transform:translateX(0)}to{transform:translateX(110px)}}@media (max-width:700px){html[data-logo] .brand{gap:11px}html[data-logo] .brand .rl,html[data-logo] .brand .wm small{display:none}html[data-logo] .brand .wm b{font-size:14px;letter-spacing:.42em}html[data-logo="a"] .brand .lgA{width:44px;height:37px}html[data-logo="b"] .brand .lgB{width:40px;height:40px}html[data-logo="c"] .brand .lgC{width:32px;height:40px}}@media (prefers-reduced-motion:reduce){.brand .sh{animation:none!important}}</style>
+<script>addEventListener('DOMContentLoaded', function(){ var sh = document.querySelector('.brand .lg .sh'); var done = function(){ document.documentElement.classList.add('brand-lit'); }; if (sh) sh.addEventListener('animationend', done, { once:true }); setTimeout(done, 5000); });
+(function(){ var l = new URLSearchParams(location.search).get('logo'); if (l !== 'off') document.documentElement.dataset.logo = (l === 'b' || l === 'c') ? l : 'a'; })();</script>
+</head>
+<body>
+<header class="nav" id="nav">
+<a class="mark brand" href="#top" aria-label="Lumiere, Museo de Arte: back to the top">
+<span class="lg lgA" aria-hidden="true"><svg viewBox="0 0 64 54"><defs><linearGradient id="gA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a87a34"/><stop offset=".32" stop-color="#f7e0a8"/><stop offset=".55" stop-color="#c8994b"/><stop offset=".8" stop-color="#f2d394"/><stop offset="1" stop-color="#9c6f2c"/></linearGradient><linearGradient id="shA" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="cA"><polygon points="9.5,18.6 54.5,18.6 32,6.6"/></clipPath><mask id="mA"><g fill="#fff" stroke="#fff"><g clip-path="url(#cA)" stroke-width=".8"><line x1="32" y1="18.6" x2="61.34" y2="12.36"/><line x1="32" y1="18.6" x2="60.19" y2="8.34"/><line x1="32" y1="18.6" x2="58.49" y2="4.52"/><line x1="32" y1="18.6" x2="56.27" y2="0.97"/><line x1="32" y1="18.6" x2="53.58" y2="-2.24"/><line x1="32" y1="18.6" x2="50.47" y2="-5.04"/><line x1="32" y1="18.6" x2="47.00" y2="-7.38"/><line x1="32" y1="18.6" x2="43.24" y2="-9.22"/><line x1="32" y1="18.6" x2="39.26" y2="-10.51"/><line x1="32" y1="18.6" x2="35.14" y2="-11.24"/><line x1="32" y1="18.6" x2="30.95" y2="-11.38"/><line x1="32" y1="18.6" x2="26.79" y2="-10.94"/><line x1="32" y1="18.6" x2="22.73" y2="-9.93"/><line x1="32" y1="18.6" x2="18.85" y2="-8.36"/><line x1="32" y1="18.6" x2="15.22" y2="-6.27"/><line x1="32" y1="18.6" x2="11.93" y2="-3.69"/><line x1="32" y1="18.6" x2="9.02" y2="-0.68"/><line x1="32" y1="18.6" x2="6.56" y2="2.70"/><line x1="32" y1="18.6" x2="4.59" y2="6.40"/><line x1="32" y1="18.6" x2="3.16" y2="10.33"/></g><path d="M28.1 18.6a3.9 3.9 0 0 1 7.8 0z"/><path d="M29.4 42.6v-7a2.6 2.6 0 0 1 5.2 0v7z" stroke="none"/></g></mask></defs>
+<g class="gold"><g clip-path="url(#cA)" stroke="url(#gA)" stroke-width=".7"><line x1="32" y1="18.6" x2="61.34" y2="12.36"/><line x1="32" y1="18.6" x2="60.19" y2="8.34"/><line x1="32" y1="18.6" x2="58.49" y2="4.52"/><line x1="32" y1="18.6" x2="56.27" y2="0.97"/><line x1="32" y1="18.6" x2="53.58" y2="-2.24"/><line x1="32" y1="18.6" x2="50.47" y2="-5.04"/><line x1="32" y1="18.6" x2="47.00" y2="-7.38"/><line x1="32" y1="18.6" x2="43.24" y2="-9.22"/><line x1="32" y1="18.6" x2="39.26" y2="-10.51"/><line x1="32" y1="18.6" x2="35.14" y2="-11.24"/><line x1="32" y1="18.6" x2="30.95" y2="-11.38"/><line x1="32" y1="18.6" x2="26.79" y2="-10.94"/><line x1="32" y1="18.6" x2="22.73" y2="-9.93"/><line x1="32" y1="18.6" x2="18.85" y2="-8.36"/><line x1="32" y1="18.6" x2="15.22" y2="-6.27"/><line x1="32" y1="18.6" x2="11.93" y2="-3.69"/><line x1="32" y1="18.6" x2="9.02" y2="-0.68"/><line x1="32" y1="18.6" x2="6.56" y2="2.70"/><line x1="32" y1="18.6" x2="4.59" y2="6.40"/><line x1="32" y1="18.6" x2="3.16" y2="10.33"/></g><path d="M28.1 18.6a3.9 3.9 0 0 1 7.8 0z" fill="url(#gA)"/><path d="M29.4 42.6v-7a2.6 2.6 0 0 1 5.2 0v7z" fill="url(#gA)"/></g>
+<polygon points="3.5,20.2 60.5,20.2 32,3" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/><polygon points="9.5,18.6 54.5,18.6 32,6.6" fill="none" stroke="currentColor" stroke-width=".45" opacity=".6"/>
+<rect x="5.5" y="20.8" width="53" height="3.1" fill="none" stroke="currentColor" stroke-width=".85"/><g fill="currentColor" opacity=".85"><rect x="7.6" y="24.4" width="1.2" height="1.1"/><rect x="10.3" y="24.4" width="1.2" height="1.1"/><rect x="13.1" y="24.4" width="1.2" height="1.1"/><rect x="15.8" y="24.4" width="1.2" height="1.1"/><rect x="18.6" y="24.4" width="1.2" height="1.1"/><rect x="21.4" y="24.4" width="1.2" height="1.1"/><rect x="24.1" y="24.4" width="1.2" height="1.1"/><rect x="26.9" y="24.4" width="1.2" height="1.1"/><rect x="29.6" y="24.4" width="1.2" height="1.1"/><rect x="32.4" y="24.4" width="1.2" height="1.1"/><rect x="35.1" y="24.4" width="1.2" height="1.1"/><rect x="37.9" y="24.4" width="1.2" height="1.1"/><rect x="40.6" y="24.4" width="1.2" height="1.1"/><rect x="43.4" y="24.4" width="1.2" height="1.1"/><rect x="46.1" y="24.4" width="1.2" height="1.1"/><rect x="48.9" y="24.4" width="1.2" height="1.1"/><rect x="51.6" y="24.4" width="1.2" height="1.1"/><rect x="54.4" y="24.4" width="1.2" height="1.1"/></g><rect x="10.3" y="27.2" width="4.4" height="15.4" fill="none" stroke="currentColor" stroke-width=".8"/><line x1="11.75" y1="28.2" x2="11.75" y2="41.6" stroke="currentColor" stroke-width=".35" opacity=".7"/><line x1="13.25" y1="28.2" x2="13.25" y2="41.6" stroke="currentColor" stroke-width=".35" opacity=".7"/><rect x="9.4" y="25.9" width="6.2" height="1.3" fill="currentColor"/><rect x="9.4" y="42.6" width="6.2" height="1.1" fill="currentColor"/><rect x="23.3" y="27.2" width="4.4" height="15.4" fill="none" stroke="currentColor" stroke-width=".8"/><line x1="24.75" y1="28.2" x2="24.75" y2="41.6" stroke="currentColor" stroke-width=".35" opacity=".7"/><line x1="26.25" y1="28.2" x2="26.25" y2="41.6" stroke="currentColor" stroke-width=".35" opacity=".7"/><rect x="22.4" y="25.9" width="6.2" height="1.3" fill="currentColor"/><rect x="22.4" y="42.6" width="6.2" height="1.1" fill="currentColor"/><rect x="36.3" y="27.2" width="4.4" height="15.4" fill="none" stroke="currentColor" stroke-width=".8"/><line x1="37.75" y1="28.2" x2="37.75" y2="41.6" stroke="currentColor" stroke-width=".35" opacity=".7"/><line x1="39.25" y1="28.2" x2="39.25" y2="41.6" stroke="currentColor" stroke-width=".35" opacity=".7"/><rect x="35.4" y="25.9" width="6.2" height="1.3" fill="currentColor"/><rect x="35.4" y="42.6" width="6.2" height="1.1" fill="currentColor"/><rect x="49.3" y="27.2" width="4.4" height="15.4" fill="none" stroke="currentColor" stroke-width=".8"/><line x1="50.75" y1="28.2" x2="50.75" y2="41.6" stroke="currentColor" stroke-width=".35" opacity=".7"/><line x1="52.25" y1="28.2" x2="52.25" y2="41.6" stroke="currentColor" stroke-width=".35" opacity=".7"/><rect x="48.4" y="25.9" width="6.2" height="1.3" fill="currentColor"/><rect x="48.4" y="42.6" width="6.2" height="1.1" fill="currentColor"/>
+<rect x="4" y="44" width="56" height="1.6" fill="currentColor"/><rect x="2" y="46.6" width="60" height="1.6" fill="currentColor" opacity=".8"/><rect x="0" y="49.2" width="64" height="1.6" fill="currentColor" opacity=".62"/>
+<g mask="url(#mA)"><rect class="sh" x="-30" y="0" width="22" height="54" fill="url(#shA)"/></g></svg></span>
+<span class="lg lgB" aria-hidden="true"><svg viewBox="0 0 56 56"><defs><linearGradient id="gB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a87a34"/><stop offset=".32" stop-color="#f7e0a8"/><stop offset=".55" stop-color="#c8994b"/><stop offset=".8" stop-color="#f2d394"/><stop offset="1" stop-color="#9c6f2c"/></linearGradient><linearGradient id="shB" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="cB"><circle cx="28" cy="28" r="22"/></clipPath><mask id="mB"><g fill="#fff" stroke="#fff"><circle cx="28" cy="28" r="27.2" fill="none" stroke-width="1.3"/><circle cx="52.70" cy="28.00" r=".75"/><circle cx="52.40" cy="31.86" r=".75"/><circle cx="51.49" cy="35.63" r=".75"/><circle cx="50.01" cy="39.21" r=".75"/><circle cx="47.98" cy="42.52" r=".75"/><circle cx="45.47" cy="45.47" r=".75"/><circle cx="42.52" cy="47.98" r=".75"/><circle cx="39.21" cy="50.01" r=".75"/><circle cx="35.63" cy="51.49" r=".75"/><circle cx="31.86" cy="52.40" r=".75"/><circle cx="28.00" cy="52.70" r=".75"/><circle cx="24.14" cy="52.40" r=".75"/><circle cx="20.37" cy="51.49" r=".75"/><circle cx="16.79" cy="50.01" r=".75"/><circle cx="13.48" cy="47.98" r=".75"/><circle cx="10.53" cy="45.47" r=".75"/><circle cx="8.02" cy="42.52" r=".75"/><circle cx="5.99" cy="39.21" r=".75"/><circle cx="4.51" cy="35.63" r=".75"/><circle cx="3.60" cy="31.86" r=".75"/><circle cx="3.30" cy="28.00" r=".75"/><circle cx="3.60" cy="24.14" r=".75"/><circle cx="4.51" cy="20.37" r=".75"/><circle cx="5.99" cy="16.79" r=".75"/><circle cx="8.02" cy="13.48" r=".75"/><circle cx="10.53" cy="10.53" r=".75"/><circle cx="13.48" cy="8.02" r=".75"/><circle cx="16.79" cy="5.99" r=".75"/><circle cx="20.37" cy="4.51" r=".75"/><circle cx="24.14" cy="3.60" r=".75"/><circle cx="28.00" cy="3.30" r=".75"/><circle cx="31.86" cy="3.60" r=".75"/><circle cx="35.63" cy="4.51" r=".75"/><circle cx="39.21" cy="5.99" r=".75"/><circle cx="42.52" cy="8.02" r=".75"/><circle cx="45.47" cy="10.53" r=".75"/><circle cx="47.98" cy="13.48" r=".75"/><circle cx="50.01" cy="16.79" r=".75"/><circle cx="51.49" cy="20.37" r=".75"/><circle cx="52.40" cy="24.14" r=".75"/><g clip-path="url(#cB)" stroke-width=".55"><line x1="21.00" y1="31.00" x2="7.00" y2="31.00"/><line x1="21.11" y1="29.78" x2="13.23" y2="28.40"/><line x1="21.42" y1="28.61" x2="8.27" y2="23.82"/><line x1="21.94" y1="27.50" x2="15.01" y2="23.50"/><line x1="22.64" y1="26.50" x2="11.91" y2="17.50"/><line x1="23.50" y1="25.64" x2="18.36" y2="19.51"/><line x1="24.50" y1="24.94" x2="17.50" y2="12.81"/><line x1="25.61" y1="24.42" x2="22.87" y2="16.90"/><line x1="26.78" y1="24.11" x2="24.35" y2="10.32"/><line x1="28.00" y1="24.00" x2="28.00" y2="16.00"/><line x1="29.22" y1="24.11" x2="31.65" y2="10.32"/><line x1="30.39" y1="24.42" x2="33.13" y2="16.90"/><line x1="31.50" y1="24.94" x2="38.50" y2="12.81"/><line x1="32.50" y1="25.64" x2="37.64" y2="19.51"/><line x1="33.36" y1="26.50" x2="44.09" y2="17.50"/><line x1="34.06" y1="27.50" x2="40.99" y2="23.50"/><line x1="34.58" y1="28.61" x2="47.73" y2="23.82"/><line x1="34.89" y1="29.78" x2="42.77" y2="28.40"/><line x1="35.00" y1="31.00" x2="49.00" y2="31.00"/></g><rect x="27.35" y="25.6" width="1.3" height="15.4" stroke="none"/></g></mask></defs>
+<circle cx="28" cy="28" r="27.2" fill="none" stroke="url(#gB)" stroke-width="1.3"/><g fill="url(#gB)"><circle cx="52.70" cy="28.00" r=".75"/><circle cx="52.40" cy="31.86" r=".75"/><circle cx="51.49" cy="35.63" r=".75"/><circle cx="50.01" cy="39.21" r=".75"/><circle cx="47.98" cy="42.52" r=".75"/><circle cx="45.47" cy="45.47" r=".75"/><circle cx="42.52" cy="47.98" r=".75"/><circle cx="39.21" cy="50.01" r=".75"/><circle cx="35.63" cy="51.49" r=".75"/><circle cx="31.86" cy="52.40" r=".75"/><circle cx="28.00" cy="52.70" r=".75"/><circle cx="24.14" cy="52.40" r=".75"/><circle cx="20.37" cy="51.49" r=".75"/><circle cx="16.79" cy="50.01" r=".75"/><circle cx="13.48" cy="47.98" r=".75"/><circle cx="10.53" cy="45.47" r=".75"/><circle cx="8.02" cy="42.52" r=".75"/><circle cx="5.99" cy="39.21" r=".75"/><circle cx="4.51" cy="35.63" r=".75"/><circle cx="3.60" cy="31.86" r=".75"/><circle cx="3.30" cy="28.00" r=".75"/><circle cx="3.60" cy="24.14" r=".75"/><circle cx="4.51" cy="20.37" r=".75"/><circle cx="5.99" cy="16.79" r=".75"/><circle cx="8.02" cy="13.48" r=".75"/><circle cx="10.53" cy="10.53" r=".75"/><circle cx="13.48" cy="8.02" r=".75"/><circle cx="16.79" cy="5.99" r=".75"/><circle cx="20.37" cy="4.51" r=".75"/><circle cx="24.14" cy="3.60" r=".75"/><circle cx="28.00" cy="3.30" r=".75"/><circle cx="31.86" cy="3.60" r=".75"/><circle cx="35.63" cy="4.51" r=".75"/><circle cx="39.21" cy="5.99" r=".75"/><circle cx="42.52" cy="8.02" r=".75"/><circle cx="45.47" cy="10.53" r=".75"/><circle cx="47.98" cy="13.48" r=".75"/><circle cx="50.01" cy="16.79" r=".75"/><circle cx="51.49" cy="20.37" r=".75"/><circle cx="52.40" cy="24.14" r=".75"/></g><circle cx="28" cy="28" r="22.4" fill="none" stroke="currentColor" stroke-width=".6"/>
+<g clip-path="url(#cB)" stroke="url(#gB)" stroke-width=".55" opacity=".9"><line x1="21.00" y1="31.00" x2="7.00" y2="31.00"/><line x1="21.11" y1="29.78" x2="13.23" y2="28.40"/><line x1="21.42" y1="28.61" x2="8.27" y2="23.82"/><line x1="21.94" y1="27.50" x2="15.01" y2="23.50"/><line x1="22.64" y1="26.50" x2="11.91" y2="17.50"/><line x1="23.50" y1="25.64" x2="18.36" y2="19.51"/><line x1="24.50" y1="24.94" x2="17.50" y2="12.81"/><line x1="25.61" y1="24.42" x2="22.87" y2="16.90"/><line x1="26.78" y1="24.11" x2="24.35" y2="10.32"/><line x1="28.00" y1="24.00" x2="28.00" y2="16.00"/><line x1="29.22" y1="24.11" x2="31.65" y2="10.32"/><line x1="30.39" y1="24.42" x2="33.13" y2="16.90"/><line x1="31.50" y1="24.94" x2="38.50" y2="12.81"/><line x1="32.50" y1="25.64" x2="37.64" y2="19.51"/><line x1="33.36" y1="26.50" x2="44.09" y2="17.50"/><line x1="34.06" y1="27.50" x2="40.99" y2="23.50"/><line x1="34.58" y1="28.61" x2="47.73" y2="23.82"/><line x1="34.89" y1="29.78" x2="42.77" y2="28.40"/><line x1="35.00" y1="31.00" x2="49.00" y2="31.00"/></g>
+<path d="M21.8 41V29.4a6.2 6.2 0 0 1 12.4 0V41z" fill="#15101a"/><path d="M21.8 41V29.4a6.2 6.2 0 0 1 12.4 0V41" fill="none" stroke="currentColor" stroke-width=".9"/><rect x="27.35" y="25.6" width="1.3" height="15.4" fill="url(#gB)"/><path d="M15 41.5h26" stroke="currentColor" stroke-width=".9"/><path d="M27.3 41.9h1.4l4.2 2.6h-9.8z" fill="url(#gB)" opacity=".7"/>
+<g mask="url(#mB)"><rect class="sh" x="-30" y="0" width="22" height="56" fill="url(#shB)"/></g></svg></span>
+<span class="lg lgC" aria-hidden="true"><svg viewBox="0 0 46 58"><defs><linearGradient id="gC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a87a34"/><stop offset=".32" stop-color="#f7e0a8"/><stop offset=".55" stop-color="#c8994b"/><stop offset=".8" stop-color="#f2d394"/><stop offset="1" stop-color="#9c6f2c"/></linearGradient><linearGradient id="shC" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="mC"><g fill="none" stroke="#fff"><ellipse cx="23" cy="29" rx="19.5" ry="25" stroke-width="1.4"/><path d="M15.5 3.8c2.6-2.8 5-2.8 7.5 0 2.5-2.8 4.9-2.8 7.5 0M15.5 54.2c2.6 2.8 5 2.8 7.5 0 2.5 2.8 4.9 2.8 7.5 0" stroke-width="1"/><text x="30.4" y="38.2" font-family="Spectral, Georgia, serif" font-style="italic" font-weight="300" font-size="15" fill="#fff" stroke="none" text-anchor="middle">m</text></g></mask></defs>
+<ellipse cx="23" cy="29" rx="19.5" ry="25" fill="none" stroke="url(#gC)" stroke-width="1.4"/><ellipse cx="23" cy="29" rx="16.6" ry="22" fill="none" stroke="currentColor" stroke-width=".5" opacity=".75"/>
+<path d="M15.5 3.8c2.6-2.8 5-2.8 7.5 0 2.5-2.8 4.9-2.8 7.5 0M15.5 54.2c2.6 2.8 5 2.8 7.5 0 2.5 2.8 4.9 2.8 7.5 0" fill="none" stroke="url(#gC)" stroke-width="1"/><circle cx="23" cy="3.6" r=".9" fill="url(#gC)"/><circle cx="23" cy="54.4" r=".9" fill="url(#gC)"/>
+<text x="18.2" y="37.4" font-family="Spectral, Georgia, serif" font-weight="300" font-size="27" fill="currentColor" text-anchor="middle">L</text><text x="30.4" y="38.2" font-family="Spectral, Georgia, serif" font-style="italic" font-weight="300" font-size="15" fill="url(#gC)" text-anchor="middle">m</text>
+<g mask="url(#mC)"><rect class="sh" x="-30" y="0" width="22" height="58" fill="url(#shC)"/></g></svg></span>
+<span class="wm"><b>Lumiere</b><i class="rl"><em></em></i><small>Museo de Arte</small></span>
+</a>
+<p class="nav-c" aria-label="Address and today's hours"><span>4 quai des Verrières</span><i></i><span id="todayN">Abierto hoy, 10:00 – 18:00</span></p>
+<div class="nav-r">
+<button class="menu-b" id="menuB" type="button" aria-expanded="false" aria-controls="hang"><svg viewBox="0 0 22 16" aria-hidden="true"><path d="M1 1.5h20M11 1.5L4.5 9M11 1.5L17.5 9"/><rect x="3.5" y="9" width="15" height="6"/></svg><svg class="mb-alt" viewBox="0 0 22 16" aria-hidden="true"><path d="M2 5h18M2 11h18"/></svg><span class="mb-t">Menu</span></button>
+<a class="pill buy" href="#billets">Entradas</a>
+</div>
+</header>
+<nav class="hang" id="hang" aria-label="Menú principal" hidden>
+<div class="veil"></div>
+<i class="rail" aria-hidden="true"></i>
+<ol class="mlist">
+<li data-img="assets/landing/escalier.jpg" data-ar="0.8" data-t="La Gran Escalera" data-c="Room 1 · then the Gallery and the Antiquities Room"><a href="#salles"><small>01</small><span><b>Rooms</b></span></a></li>
+<li data-img="assets/galerie/sb1.jpg" data-ar="1.405" data-t="Atardecer en el Vado" data-c="Pieter Ostrander, 1851 · in the collection"><a href="#collection"><small>02</small><span><b>Colección</b></span></a></li>
+<li data-img="assets/galerie/t8.jpg" data-ar="1.778" data-t="El Caminante en la Cresta" data-c="Johan Ekdahl, 1838 · Horas Doradas, until 1 March"><a href="#programme"><small>03</small><span><b>Agenda</b></span></a></li>
+<li data-img="assets/landing/facade.jpg" data-ar="0.8" data-t="4 quai des Verrières" data-c="Verrières metro, line 4 · step-free access"><a href="#visiter"><small>04</small><span><b>Visita</b></span></a></li>
+<li data-img="assets/galerie/sd1.jpg" data-ar="1.402" data-t="Puerto al Atardecer" data-c="Hendrik Solvaag, 1845 · tickets from €10"><a href="#billets"><small>05</small><span><b>Entradas</b></span></a></li>
+</ol>
+<figure class="hung" aria-hidden="true">
+<svg class="wires"><line/><line/><circle r="2.8"/></svg>
+<div class="fr"><div class="cv"><img alt=""><img alt=""></div></div>
+<figcaption class="mcart"><b></b><span></span></figcaption>
+</figure>
+<div class="minfo"><span id="mToday">Abierto hoy, 10:00 – 18:00</span><span>4 quai des Verrières · Metro Verrières, línea 4</span><span>Horas Doradas · hasta el 1 de marzo de 2027</span></div>
+</nav>
+<canvas id="wash" aria-hidden="true"></canvas>
+<div id="peek" aria-hidden="true"><img alt=""></div>
+<main id="top">
+<section class="scene" id="hero" data-look data-nowash style="--len:1795vh" aria-label="La fachada, la gran escalera y la puerta en su rellano, la Galería, su gran paisaje que se abre a la Sala de Antigüedades, y la salida por la abertura detrás de su estatua">
+<div class="stage">
+<div class="room" data-room="sculpture" data-src="sculpture.html?v=37"><iframe title="La Sala de Antigüedades" tabindex="-1"></iframe><picture class="poster" aria-hidden="true"><source media="(max-aspect-ratio: 1/1)" srcset="assets/landing/poster-sculpture-m.jpg"><img src="assets/landing/poster-sculpture-d.jpg" alt="" fetchpriority="low" decoding="async"></picture></div>
+<div class="room" data-room="galerie" data-src="galerie-dev.html?v=23"><iframe title="La Galería" tabindex="-1"></iframe><picture class="poster" aria-hidden="true"><source media="(max-aspect-ratio: 1/1)" srcset="assets/landing/poster-galerie-m.jpg"><img src="assets/landing/poster-galerie-d.jpg" alt="" fetchpriority="low" decoding="async"></picture></div>
+<div class="room" data-room="entree" data-src="entree3d.html?v=14"><iframe title="The museum's façade at dusk, then its grand staircase" tabindex="-1"></iframe><picture class="poster" aria-hidden="true"><source media="(max-aspect-ratio: 1/1)" srcset="assets/landing/poster-entree-m.jpg"><img src="assets/landing/poster-entree-d.jpg" alt="" fetchpriority="high" decoding="async"></picture></div>
+<div class="black" id="black"></div>
+<canvas id="toile3" class="tl" role="img" aria-label="Puerto al Atardecer, on the other side of the painting"></canvas>
+<canvas id="toile2" class="tl" role="img" aria-label="El Caminante en la Cresta, full screen"></canvas>
+<canvas id="toile" role="img" aria-label="The chosen painting, full screen"></canvas>
+<h1 class="hero">Lumiere, un museo de arte para recorrer. Sube los escalones, atraviesa las puertas, sube la gran escalera y pasa por la puerta del rellano: la Galería; detrás de su gran paisaje, la Sala de Antigüedades.</h1>
+<div class="ttl" data-v="-560,-436"><small>Museo de Arte</small><b>Lumiere</b><em><span class="ln"><span>Un museo</span></span><span class="ln"><span>to <span class="w">walk</span></span></span><span class="ln"><span>a pie.</span></span></em><span class="sub">Tres salas, de la Antigüedad al siglo XIX.</span><i class="scue"><span class="drop" aria-hidden="true"></span>Desplázate para entrar</i></div>
+<div class="cap" data-v="-250,-110"><small>La Gran Escalera</small><b>Una puerta espera en el rellano.</b><span>Súbela y sigue: detrás está la Galería.</span></div>
+<div class="open" data-v="-560,-430">
+<span class="exf" aria-hidden="true"><img src="assets/galerie/t8.jpg" alt="" decoding="async"></span>
+<p class="ex"><small>Exposición</small><b>Horas Doradas</b><span>Paisajes, siglos XVII–XIX</span><span>Hasta el 1 de marzo de 2027</span></p>
+<p class="today" id="today">Abierto hoy, 10:00 – 18:00</p>
+<a class="pill solid" href="#billets">Reservar entrada</a>
+</div>
+<div class="cap" data-v="865,1075"><small>Room 3</small><b>La Sala de Antigüedades</b><span>Seis pinturas alrededor de la diosa. Quédate un momento: las luces se apagan.</span></div>
+<div class="hint" data-v="885,1005">Arrastra para rodear la estatua</div>
+<div class="cap" data-v="76,191"><small>Room 2</small><b>La Galería</b><span>Desplázate para avanzar. Arrastra para mirar alrededor, hasta el lucernario.</span></div>
+<div class="hint" data-v="76,421">Arrastra para mirar alrededor</div>
+<div class="cap" data-v="391,526"><small>Horas Doradas · Johan Ekdahl, 1838</small><b>El Caminante en la Cresta</b><span>Al fondo de la Galería, el gran paisaje. Sigue: detrás está la Sala de Antigüedades.</span></div>
+</div>
+</section>
+<section class="sec" id="salles">
+<div class="wrap">
+<div class="sl" data-rv><span>(01)</span><span>Las salas</span><span>Tres salas · aproximadamente una hora</span></div>
+<div class="say-row">
+<p class="say" data-scrub>No miras este <span class="pic"><img src="assets/landing/sculpture.jpg" alt=""></span> museo. Lo recorres, una sala <span class="pic"><img src="assets/landing/galerie.jpg" alt=""></span> tras otra.</p>
+<p class="body" data-rv style="--d:.2s">Lumiere is a museum of art in three rooms, from Antiquity to the 19th century. Each room is a whole place, lit the way a real one is: by skylights, by lamps, by water. You walk in, you wander, you stop. Then a door, or a painting, opens onto the next.</p>
+</div>
+<div class="doors">
+<a class="door" href="#hero" style="--k:0"><span class="ph"><img src="assets/landing/escalier.jpg" alt="" loading="lazy" decoding="async"></span><span class="dlb"><span class="n">(01)</span><span class="d">5 min</span></span><h3>La Gran Escalera</h3><p>Dos tramos de mármol curvos bajo un lucernario, y una puerta en el rellano. Abre a la primera sala.</p></a>
+<a class="door" href="#exposition" style="--k:1"><span class="ph"><img src="assets/landing/galerie.jpg" alt="" loading="lazy" decoding="async"></span><span class="dlb"><span class="n">(02)</span><span class="d">20 min</span></span><h3>La Galería</h3><p>Damasco rojo, marcos dorados y un lucernario. Hasta el 1 de marzo, la exposición Horas Doradas.</p></a>
+<a class="door" href="#hero" style="--k:2"><span class="ph"><img src="assets/landing/sculpture.jpg" alt="" loading="lazy" decoding="async"></span><span class="dlb"><span class="n">(03)</span><span class="d">10 min</span></span><h3>La Sala de Antigüedades</h3><p>Una diosa de mármol en el centro de una rotonda de damasco, seis pinturas a su alrededor, y un paso detrás de ella.</p></a>
+</div>
+</div>
+</section>
+<div class="mq" aria-hidden="true"><div class="mq-t"><span>Horas Doradas</span><i></i><em>paisajes a la hora en que se apaga la luz</em><i></i><span>hasta el 1 de marzo de 2027</span><i></i><span>Horas Doradas</span><i></i><em>paisajes a la hora en que se apaga la luz</em><i></i><span>hasta el 1 de marzo de 2027</span><i></i><span>Horas Doradas</span><i></i><em>paisajes a la hora en que se apaga la luz</em><i></i><span>hasta el 1 de marzo de 2027</span><i></i></div></div>
+<section class="expo" id="exposition" aria-label="Horas Doradas, the exhibition">
+<div class="expo-pin">
+<p class="expo-ghost" aria-hidden="true">Horas Doradas</p>
+<div class="expo-track">
+<div class="expo-intro">
+<p class="kick"><span class="sln">(02)</span> Exposición · La Galería</p>
+<h2>Horas Doradas</h2>
+<p class="dates">12 de noviembre de 2026 – 1 de marzo de 2027</p>
+<p class="body">Fifteen landscapes painted between 1640 and 1895, each caught at the hour the light goes down: ridges at sunset, fords in the evening, harbours, thaw at dusk. Hung frame to frame, from the floor to the skylight, as in the salons of old.</p>
+<p class="body cur">Comisariada por Hélène Marchetti, Conservadora de Pinturas.</p>
+<div class="acts"><a class="pill solid" href="#billets">Reservar · desde 10 €</a><a class="pill line" href="#programme">Visita guiada los sábados</a></div>
+</div>
+<figure class="ework lamped"><i class="pool"></i><i class="bar"></i><div class="gilt"><img src="assets/galerie/t8.jpg" alt="Johan Ekdahl, El Caminante en la Cresta, 1838" width="1024" height="576"></div><figcaption><b>El Caminante en la Cresta</b>Johan Ekdahl, 1838</figcaption></figure>
+<figure class="ework lamped"><i class="pool"></i><i class="bar"></i><div class="gilt"><img src="assets/galerie/sb1.jpg" alt="Pieter Ostrander, Atardecer en el Vado, 1851" width="1023" height="728"></div><figcaption><b>Atardecer en el Vado</b>Pieter Ostrander, 1851</figcaption></figure>
+<figure class="ework lamped"><i class="pool"></i><i class="bar"></i><div class="gilt"><img src="assets/galerie/sb4.jpg" alt="Émile Dorvaux, La Última Carga, 1868" width="1024" height="726"></div><figcaption><b>La Última Carga</b>Émile Dorvaux, 1868</figcaption></figure>
+<figure class="ework lamped"><i class="pool"></i><i class="bar"></i><div class="gilt"><img src="assets/galerie/t1.jpg" alt="Ingrid Saelen, Deshielo al Anochecer, 1894" width="1024" height="683"></div><figcaption><b>Deshielo al Anochecer</b>Ingrid Saelen, 1894</figcaption></figure>
+<figure class="ework lamped"><i class="pool"></i><i class="bar"></i><div class="gilt"><img src="assets/galerie/sd1.jpg" alt="Hendrik Solvaag, Puerto al Atardecer, 1845" width="1019" height="727"></div><figcaption><b>Puerto al Atardecer</b>Hendrik Solvaag, 1845</figcaption></figure>
+<div class="expo-end"><p>Diez más cuelgan en la Galería, bajo el lucernario.</p><a class="pill solid" href="#billets">Reservar entrada · desde 10 €</a></div>
+</div>
+<div class="expo-bar" aria-hidden="true"><span class="expo-n">01 / 05</span><i><b></b></i><span>Horas Doradas</span></div>
+</div>
+</section>
+<section class="sec" id="collection">
+<div class="wrap">
+<div class="sl" data-rv><span>(03)</span><span>La colección</span><span>Veinticuatro pinturas</span></div>
+<div class="say-row">
+<p class="say" data-scrub>Veinticuatro pinturas <span class="pic"><img src="assets/galerie/sc1.jpg" alt=""></span> colgadas marco a marco.</p>
+<p class="body" data-rv style="--d:.2s">Landscapes, portraits, still lifes: the Gallery follows the hang of the 19th-century salons, from the floor to the cornice. Every painting has its label; here are a few, to read up close.</p>
+</div>
+<div class="cards" id="cards"></div>
+</div>
+</section>
+<section class="sec" id="programme">
+<div class="wrap">
+<div class="sl" data-rv><span>(04)</span><span>Agenda</span><span>Diciembre 2026</span></div>
+<h2 data-rv>Este mes en el museo.</h2>
+<div class="prog">
+<article class="ev" data-rv style="--d:0.00s"><time><b>10</b>Dic · Jueves</time><div><h3>Late opening: the Grand Staircase</h3><p>The skylight goes dark and only the chandelier lights the stairs.</p></div><span class="when">7 – 11 pm</span><button class="pill" type="button" data-date="2026-12-10" data-slot="19">Book</button></article>
+<article class="ev" data-rv style="--d:0.12s"><time><b>12</b>Dec · Saturday</time><div><h3>How to read a painting</h3><p>A guided tour of the Gallery: three paintings, one hour, and time to look properly.</p></div><span class="when">11 am</span><button class="pill" type="button" data-date="2026-12-12" data-slot="11">Book</button></article>
+<article class="ev" data-rv style="--d:0.24s"><time><b>13</b>Dec · Sunday</time><div><h3>Drawing the goddess</h3><p>A family workshop in the Antiquities Room, ages six and up. Materials provided.</p></div><span class="when">3 pm</span><button class="pill" type="button" data-date="2026-12-13" data-slot="15">Book</button></article>
+<article class="ev" data-rv style="--d:0.36s"><time><b>17</b>Dic · Jueves</time><div><h3>Quartet under the skylight</h3><p>Schubert and Ravel in the Gallery, from the benches.</p></div><span class="when">8 pm</span><button class="pill" type="button" data-date="2026-12-17" data-slot="20">Book</button></article>
+</div>
+</div>
+</section>
+<section class="sec" id="visiter">
+<div class="wrap">
+<div class="sl" data-rv><span>(05)</span><span>Visita</span><span>4 quai des Verrières</span></div>
+<div class="visit">
+<div class="info">
+<h2 data-rv>Come slowly. The light isn't going anywhere.</h2>
+<p class="body" data-rv style="--d:.15s">Allow an hour for the three rooms. The benches are there to be sat on, and there is no set route.</p>
+</div>
+<div class="hours" data-rv style="--d:.1s">
+<dl>
+<dt>Tuesday – Sunday</dt><dd>10 am – 6 pm</dd>
+<dt>Thursday, late opening</dt><dd>until 11 pm</dd>
+<dt>Monday</dt><dd>closed</dd>
+<dt>Skylight Café</dt><dd>10 am – 5.30 pm</dd>
+<dt>Guided tours</dt><dd>English, French</dd>
+</dl>
+<div class="where"><b>4 quai des Verrières</b><p class="body">Verrières metro, line 4. Enter through the Hall, by the water: step-free access, wheelchairs on loan at the desk, free cloakroom. Free admission on the first Sunday of the month.</p></div>
+</div>
+<div class="book" id="billets" aria-live="polite" data-rv style="--d:.2s">
+<div class="form">
+<div class="bk-head"><h3>Book your visit</h3><p>One ticket opens the three rooms and Horas Doradas.</p></div>
+<div class="bk-step"><p class="lbl"><span>01</span>Day</p><div class="bk-month"><span id="bkMonth"></span><button class="bk-arr" type="button" id="bkPrev" aria-label="Previous week"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="bk-arr" type="button" id="bkNext" aria-label="Next week"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
+<div class="days" id="bkDays"></div>
+<div class="bk-step"><p class="lbl"><span>02</span>Entry time</p><span class="bk-val" id="bkSlotNote"></span></div>
+<div class="slots" id="bkSlots"></div>
+<div class="bk-step"><p class="lbl"><span>03</span>Entradas</p><span class="bk-val">Up to 9 per type</span></div>
+<div class="tks" id="bkTks"></div>
+<div class="sum"><div><small>Total</small><span id="bkSum"></span></div><b id="bkTotal">€0</b></div>
+<button class="pill go" type="button" id="bkGo">Book</button>
+<p class="fine">Entradas are valid all day from your entry time. Free cancellation until the day before.</p>
+</div>
+<div class="ok">
+<p class="lbl">You're booked</p>
+<h3 id="okTitle"></h3>
+<p class="body" id="okLine"></p>
+<div class="code"><span>Show this code at the entrance</span><b id="okCode"></b></div>
+<button class="pill" type="button" id="bkAgain">Change booking</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="wrap">
+<div class="foot-top">
+<div>
+<h2 data-rv>A letter, whenever a room opens.</h2>
+<form class="news" id="news" data-rv style="--d:.15s"><input type="email" required placeholder="Your email address" aria-label="Email address"><button class="pill" type="submit">Suscribirse</button></form>
+<p class="news-ok" id="newsOk" aria-live="polite"></p>
+</div>
+<figure class="fpaint lamped" data-rv style="--d:.25s"><i class="pool"></i><i class="bar"></i><div class="gilt"><img src="assets/galerie/t6.jpg" alt="Anna Holm, The Letter, 1898" loading="lazy"></div><figcaption>Anna Holm, <i>The Letter</i>, 1898 · The antechamber</figcaption></figure>
+</div>
+<div class="fcols" data-rv>
+<div><b>Getting here</b><p>4 quai des Verrières<br>Verrières metro, line 4<br>Step-free access</p></div>
+<div><b>Opening hours</b><p>Tuesday – Sunday, 10 am – 6 pm<br>Thursday, late opening until 11 pm<br>Closed on Mondays</p></div>
+<div><b>Entradas</b><p>Full price €16, concessions €10<br>Free for under-18s<br><a href="#billets">Book online</a></p></div>
+</div>
+<div class="fbar">
+<span class="mark">Lumiere</span><span>Museo de Arte · 4 quai des Verrières</span>
+<ul><li><a href="#salles">Rooms</a></li><li><a href="#collection">Colección</a></li><li><a href="#programme">Agenda</a></li><li><a href="#visiter">Visita</a></li></ul>
+<span>© 2026 Lumiere, Museo de Arte</span>
+</div>
+</div>
+<p class="bigmark" aria-hidden="true"><span style="--i:0">L</span><span style="--i:1">U</span><span style="--i:2">M</span><span style="--i:3">I</span><span style="--i:4">E</span><span style="--i:5">R</span><span style="--i:6">E</span></p>
+</footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Painting"><button type="button" id="lbClose">Cerrar</button><figure><img alt=""><figcaption></figcaption></figure></div>
+<script>const clamp = (x, a, b) => Math.min(b, Math.max(a, x)), sm = x => { x = clamp(x, 0, 1); return x * x * (3 - 2 * x); };
+/* ---------- the collection, as cartels ---------- */
+const WORKS = [
+['sa1', 'Portrait of a Ferryman', 'North wall', 'Jens Arvidsen (1801 – 1866)', '1849'], ['sc3', 'Vanitas with Candlesticks', 'South wall', 'Pieter van Hoorn (1611 – 1670)', 'c. 1650'],
+['sa3', 'The Officer in Red', 'North wall', 'Thomas Ashcombe (1752 – 1819)', '1784'], ['sd2', 'Skaters below the Steeple', 'North wall, upper row', 'Willem Aertsz Broek (1621 – 1679)', 'c. 1660'],
+['t6', 'The Letter', 'The antechamber', 'Anna Holm (1852 – 1921)', '1898'], ['sb2', 'Mist on the Pond', 'South wall, upper row', 'Lucien Vasseur (1830 – 1894)', '1872'],
+];
+const cards = document.getElementById('cards');
+WORKS.forEach(([f, t, mur, by, yr], i) => { const c = document.createElement('figure'); c.className = 'card lamped'; c.tabIndex = 0; c.setAttribute('data-rv', ''); c.style.setProperty('--d', (i % 3) * 0.14 + 's');
+c.innerHTML = `<i class="pool"></i><i class="bar"></i><div class="gilt"><img src="assets/galerie/${f}.jpg" alt="${t}" decoding="async"></div><h3>${t}</h3><p class="by">${by}<br>${yr}</p><dl><dt>No.</dt><dd>${String(i + 7).padStart(3, '0')}</dd><dt>Room</dt><dd>La Galería</dd><dt>Medium</dt><dd>Oil on canvas</dd><dt>Hung</dt><dd>${mur}</dd></dl>`;
+const open = () => openLB(f, t, by, yr); c.addEventListener('click', open); c.addEventListener('keydown', e => { if (e.key === 'Enter') open(); }); cards.appendChild(c); });
+const lb = document.getElementById('lb');
+function openLB(f, t, by, yr){ lb.querySelector('img').src = `assets/galerie/${f}.jpg`; lb.querySelector('img').alt = t; lb.querySelector('figcaption').innerHTML = `<b>${t}</b>${by}, ${yr} · Oil on canvas · La Galería`; lb.classList.add('on'); }
+lb.addEventListener('click', e => { if (e.target === lb || e.target.id === 'lbClose') lb.classList.remove('on'); });
+addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('on'); });
+document.getElementById('news').addEventListener('submit', e => { e.preventDefault(); document.getElementById('newsOk').textContent = 'Thank you. The next letter will arrive when a room opens.'; e.target.reset(); });
+/* ---------- the opening screen: today's hours ---------- */
+{ const d = new Date(), wd = d.getDay(), h = d.getHours() + d.getMinutes() / 60, close = wd === 4 ? 23 : 18, el = document.getElementById('today');
+el.textContent = wd === 1 ? "Closed on Mondays · open tomorrow from 10 am" : h >= close ? `Closed for today · open ${wd === 0 ? 'Tuesday' : 'tomorrow'} from 10 am`
+: `Open today, 10 am – ${close - 12} pm${wd === 4 ? ' · late opening' : ''}`; }
+/* ---------- tickets: a day, an hour, how many; nocturne prices after 19 h ---------- */
+const BKD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], BKDL = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+const BKMF = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const BKM = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const bkToday = new Date(); bkToday.setHours(0, 0, 0, 0);
+const bkDays = [...Array(21)].map((_, i) => { const d = new Date(bkToday); d.setDate(d.getDate() + i); return d; });
+const slotsOf = d => { if (d.getDay() === 1) return []; let h = [10, 11, 12, 14, 15, 16]; if (d.getDay() === 4) h = h.concat([19, 20, 21]);
+if (+d === +bkToday){ const now = new Date().getHours(); h = h.filter(x => x > now); } return h; };
+const priceOf = slot => slot >= 19 ? { plein:20, reduit:14, jeune:0 } : { plein:16, reduit:10, jeune:0 };
+const TK = [['plein', 'Full price', 'All three rooms'], ['reduit', 'Concession', 'Students, under 26'], ['jeune', 'Under 18', 'With an adult']];
+const BK = { day:0, slot:null, page:0, q:{ plein:2, reduit:0, jeune:0 } };
+const bkEl = document.getElementById('billets'), $ = id => document.getElementById(id), hh = h => h < 12 ? h + ' am' : h === 12 ? '12 pm' : (h - 12) + ' pm', eur = x => '€' + x;
+function bkPickDay(i){ BK.day = i; BK.page = Math.floor(i / 7); const sl = slotsOf(bkDays[i]); if (!sl.includes(BK.slot)) BK.slot = sl[0] ?? null; }
+function bkRender(){
+const wk = bkDays.slice(BK.page * 7, BK.page * 7 + 7), w0 = wk[0], w6 = wk[wk.length - 1];
+$('bkMonth').textContent = w0.getMonth() === w6.getMonth() ? `${BKMF[w0.getMonth()]} ${w0.getFullYear()}` : `${BKM[w0.getMonth()]} – ${BKM[w6.getMonth()]} ${w6.getFullYear()}`;
+$('bkPrev').disabled = BK.page === 0; $('bkNext').disabled = (BK.page + 1) * 7 >= bkDays.length;
+$('bkDays').innerHTML = wk.map((d, j) => { const i = BK.page * 7 + j, open = slotsOf(d).length > 0, noc = d.getDay() === 4;
+return `<button class="day" type="button" data-i="${i}" aria-pressed="${i === BK.day}" ${open ? '' : 'disabled'} aria-label="${BKDL[d.getDay()]} ${d.getDate()} ${BKM[d.getMonth()]}${open ? '' : ', closed'}"><span>${i === 0 ? 'Today' : BKD[d.getDay()]}</span><b>${d.getDate()}</b><i class="${noc ? 'late' : ''}">${d.getDay() === 1 ? 'closed' : noc ? 'late' : ''}</i></button>`; }).join('');
+const d = bkDays[BK.day], sl = slotsOf(d);
+$('bkSlots').innerHTML = sl.map(h => `<button class="slot" type="button" data-h="${h}" aria-pressed="${h === BK.slot}">${hh(h)}</button>`).join('');
+$('bkSlotNote').textContent = d.getDay() === 4 ? 'Late opening until 11 pm' : 'Last entry 4 pm';
+const pr = priceOf(BK.slot);
+$('bkTks').innerHTML = TK.map(([k, n, sub]) => `<div class="tk"><div><b>${k === 'plein' && BK.slot >= 19 ? 'Apertura nocturna' : n}</b><small>${sub}</small></div><span class="pr">${pr[k] ? eur(pr[k]) : 'Free'}</span>
+<div class="step" role="group" aria-label="${n} tickets"><button type="button" data-k="${k}" data-d="-1" aria-label="One fewer ${n} ticket" ${BK.q[k] ? '' : 'disabled'}>−</button><span>${BK.q[k]}</span><button type="button" data-k="${k}" data-d="1" aria-label="One more ${n} ticket" ${BK.q[k] < 9 ? '' : 'disabled'}>+</button></div></div>`).join('');
+const n = BK.q.plein + BK.q.reduit + BK.q.jeune, tot = TK.reduce((a, [k]) => a + pr[k] * BK.q[k], 0);
+$('bkSum').textContent = `${BKDL[d.getDay()]} ${d.getDate()} ${BKM[d.getMonth()]} · ${hh(BK.slot)} · ${n} ticket${n === 1 ? '' : 's'}`;
+$('bkTotal').textContent = eur(tot);
+$('bkGo').disabled = !n; $('bkGo').textContent = n ? `Book · ${eur(tot)}` : 'Choose your tickets';
+}
+bkEl.addEventListener('click', e => { const b = e.target.closest('button'); if (!b || b.disabled) return;
+if (b.classList.contains('day')){ bkPickDay(+b.dataset.i); bkRender(); }
+else if (b.classList.contains('slot')){ BK.slot = +b.dataset.h; bkRender(); }
+else if (b.id === 'bkPrev' || b.id === 'bkNext'){ BK.page += b.id === 'bkNext' ? 1 : -1; bkRender(); }
+else if (b.dataset.k){ BK.q[b.dataset.k] = clamp(BK.q[b.dataset.k] + +b.dataset.d, 0, 9); bkRender(); } });
+$('bkGo').addEventListener('click', () => { const d = bkDays[BK.day], n = BK.q.plein + BK.q.reduit + BK.q.jeune;
+const MF = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'], wd = BKDL[d.getDay()];
+$('okTitle').textContent = `${wd} ${d.getDate()} ${MF[d.getMonth()]}, ${hh(BK.slot)}.`;
+$('okLine').textContent = `${n} ticket${n === 1 ? '' : 's'}, ${$('bkTotal').textContent}. Enter through the Hall, by the water.`;
+$('okCode').textContent = 'LUM-' + Math.random().toString(36).slice(2, 6).toUpperCase(); bkEl.classList.add('done'); });
+$('bkAgain').addEventListener('click', () => bkEl.classList.remove('done'));
+document.querySelectorAll('.ev [data-date]').forEach(b => b.addEventListener('click', () => {
+const [y, m, dd] = b.dataset.date.split('-').map(Number), i = bkDays.findIndex(d => d.getFullYear() === y && d.getMonth() === m - 1 && d.getDate() === dd);
+if (i >= 0 && slotsOf(bkDays[i]).length){ bkPickDay(i); const h = +b.dataset.slot; if (slotsOf(bkDays[i]).includes(h)) BK.slot = h; }
+bkEl.classList.remove('done'); bkRender(); scrollTo({ top:bkEl.getBoundingClientRect().top + scrollY - Math.max(90, (innerHeight - bkEl.offsetHeight) / 2), behavior:'smooth' }); }));
+bkPickDay(Math.max(0, bkDays.findIndex(d => slotsOf(d).some(h => h < 19)))); bkRender();   // opens on the next regular day, at the regular price
+/* ---------- statements: one word at a time ---------- */
+/* ---------- v25: after the harbour, the wall runs on. Things rise as they come into view, picture lights come on as you near
+them, and the exhibition is one long wall that slides past while its section holds still ---------- */
+const EX = { el:document.getElementById('exposition'), track:document.querySelector('.expo-track'), works:[...document.querySelectorAll('.ework')], n:document.querySelector('.expo-n'), bar:document.querySelector('.expo-bar b'), d:0 };
+function exSize(){ EX.d = Math.max(0, EX.track.scrollWidth - innerWidth); EX.el.style.setProperty('--h', Math.round(innerHeight + EX.d * 1.25) + 'px'); }
+exSize(); addEventListener('resize', exSize); addEventListener('load', exSize); EX.track.querySelectorAll('img').forEach(im => im.addEventListener('load', exSize));
+const rvObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); rvObs.unobserve(e.target); } }), { rootMargin:'0px 0px -10% 0px' });
+document.querySelectorAll('[data-rv]').forEach(e => rvObs.observe(e));
+const lamps = [...document.querySelectorAll('.card.lamped, .fpaint')];
+const smooth = t => t * t * (3 - 2 * t);
+function wallTick(vh){
+const r = EX.el.getBoundingClientRect(), span = r.height - vh, k = span > 0 ? smooth(clamp((-r.top / span - 0.06) / 0.86, 0, 1)) : 0, near = r.top < vh && r.bottom > 0;
+if (near){ EX.track.style.transform = `translate3d(${(-k * EX.d).toFixed(1)}px,0,0)`;
+const cx = innerWidth / 2; let best = 0, bd = 1e9;
+EX.works.forEach((w, i) => { const b = w.getBoundingClientRect(), dc = Math.abs(b.left + b.width / 2 - cx); w.classList.toggle('lit', dc < innerWidth * 0.36); if (dc < bd){ bd = dc; best = i; } });
+EX.n.textContent = String(best + 1).padStart(2, '0') + ' / ' + String(EX.works.length).padStart(2, '0');
+EX.bar.style.transform = `scaleX(${k.toFixed(4)})`; }
+for (const c of lamps){ const b = c.getBoundingClientRect(), m = b.top + b.height * 0.4; c.classList.toggle('lit', m > vh * 0.06 && m < vh * 0.88); }
+}
+const scrubs = [...document.querySelectorAll('[data-scrub]')].map(el => {
+const nodes = [...el.childNodes]; el.textContent = '';
+nodes.forEach(n => { if (n.nodeType === 3) n.textContent.split(/(\s+)/).forEach(t => { if (!t) return; if (/^\s+$/.test(t)) el.appendChild(document.createTextNode(t)); else { const s = document.createElement('span'); s.className = 'w'; s.textContent = t; el.appendChild(s); } });
+else { n.classList.add('w'); el.appendChild(n); } });
+return { el, words:[...el.querySelectorAll('.w')] }; });
+/* ---------- the index: the room follows the cursor ---------- */
+const peek = document.getElementById('peek'), peekImg = peek.querySelector('img');
+document.querySelectorAll('.idx').forEach(r => { r.addEventListener('pointerenter', () => { peekImg.src = r.dataset.peek; peek.classList.add('on'); }); r.addEventListener('pointerleave', () => peek.classList.remove('on')); });
+let px = 0, py = 0, pxs = 0, pys = 0; addEventListener('pointermove', e => { px = e.clientX; py = e.clientY; });
+/* ---------- the limewash: a wall spreads out of the room's light; later an arch opens in that wall ---------- */
+const wash = document.getElementById('wash'), gl = wash.getContext('webgl', { premultipliedAlpha:true, alpha:true, antialias:false });
+let washProg = null; const washU = {};
+if (gl){
+const vs = 'attribute vec2 p; void main(){ gl_Position = vec4(p, 0.0, 1.0); }';
+const fs = `precision highp float;
+uniform vec2 uRes, uP; uniform float uAmt, uMode; uniform vec3 uWall;
+float h(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+float n(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f); return mix(mix(h(i), h(i + vec2(1, 0)), f.x), mix(h(i + vec2(0, 1)), h(i + vec2(1, 1)), f.x), f.y); }
+float fbm(vec2 p){ float s = 0.0, a = 0.5; for (int i = 0; i < 5; i++){ s += a * n(p); p *= 2.03; a *= 0.5; } return s; }
+void main(){
+vec2 uv = gl_FragCoord.xy / uRes; float asp = uRes.x / uRes.y; vec2 q = uv * vec2(asp, 1.0);
+float w = fbm(q * 2.6) * 0.62 + fbm(q * 9.0) * 0.38, fine = n(gl_FragCoord.xy * 0.75);
+float cover, rim, shade;
+if (uMode < 1.5){   // limewash: it blooms out of the light, a wet tide line at its edge, the room dimming just ahead of it
+float R = pow(uAmt, 1.35) * 2.3;
+float v = length((uv - uP) * vec2(asp, 1.0)) + (w - 0.5) * 0.36 * smoothstep(0.0, 0.25, R);
+cover = 1.0 - smoothstep(R - 0.012, R + 0.012, v);
+rim = exp(-pow((v - R + 0.022) / 0.034, 2.0)) * cover;
+shade = exp(-pow((v - R - 0.04) / 0.06, 2.0)) * (1.0 - cover) * step(0.001, uAmt);
+} else {            // an arch opens in the wall and grows until it is the whole room
+float s = pow(uAmt, 1.7) * 1.2 * max(asp, 1.0) + 0.0001, ys = -0.06 + 0.3 * s;
+vec2 a = (uv - vec2(0.5, 0.5)) * vec2(asp, 1.0);
+float sd = a.y <= ys ? abs(a.x) - s : length(a - vec2(0.0, ys)) - s;
+sd += (w - 0.5) * 0.01;
+cover = smoothstep(-0.0025, 0.0025, sd);
+rim = exp(-pow(sd / 0.016, 2.0)) * cover;                          // the thickness of the wall at the reveal
+shade = exp(-pow(max(-sd, 0.0) / 0.06, 2.0)) * (1.0 - cover);      // and its shadow just inside the opening
+}
+vec3 col = uWall * (0.955 + 0.07 * w) * (0.985 + 0.03 * fine) * (1.0 - 0.2 * rim);
+float alpha = max(cover, shade * 0.38);
+col = mix(vec3(0.05, 0.04, 0.07), col, cover);
+gl_FragColor = vec4(col * alpha, alpha);
+}`;
+const sh = (t, s) => { const o = gl.createShader(t); gl.shaderSource(o, s); gl.compileShader(o); return o; };
+washProg = gl.createProgram(); gl.attachShader(washProg, sh(gl.VERTEX_SHADER, vs)); gl.attachShader(washProg, sh(gl.FRAGMENT_SHADER, fs)); gl.linkProgram(washProg);
+if (!gl.getProgramParameter(washProg, gl.LINK_STATUS)) washProg = null;
+else { gl.useProgram(washProg); const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+const loc = gl.getAttribLocation(washProg, 'p'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+['uRes', 'uP', 'uAmt', 'uMode', 'uWall'].forEach(k => washU[k] = gl.getUniformLocation(washProg, k)); }
+}
+function drawWash(mode, amt, P){
+const off = !washProg || mode === 0 || (mode === 1 && amt <= 0) || (mode === 2 && amt >= 0.999);
+if (off){ wash.style.display = 'none'; return; }
+const dpr = Math.min(devicePixelRatio, 1.5), W = Math.round(innerWidth * dpr), H = Math.round(innerHeight * dpr);
+if (wash.width !== W || wash.height !== H){ wash.width = W; wash.height = H; }
+wash.style.display = 'block'; gl.viewport(0, 0, W, H);
+gl.uniform2f(washU.uRes, W, H); gl.uniform2f(washU.uP, P[0], 1 - P[1]); gl.uniform1f(washU.uAmt, amt); gl.uniform1f(washU.uMode, mode); gl.uniform3f(washU.uWall, 0.922, 0.894, 0.847);
+gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT); gl.drawArrays(gl.TRIANGLES, 0, 3);
+}
+/* ---------- the rooms ---------- */
+const maxScroll = w => Math.max(1, w.document.documentElement.scrollHeight - w.innerHeight);
+const WALK = {   // where each room's walk lies in its own page (the pages smooth their cameras themselves)
+entree:(w, t) => t * maxScroll(w),
+hall:(w, t) => t * 0.996 * maxScroll(w),
+galerie:(w, t) => t * maxScroll(w),
+};
+const HIDE = '<style>.hud,.msg,#fade,#veil,.ui,#hero,#cue,#next,#hudShard,#load,#hint,#snd{display:none!important}</style>';
+const scenes = [...document.querySelectorAll('.scene')].map(el => ({
+el, stage:el.querySelector('.stage'), enter:el.hasAttribute('data-enter'), nowash:el.hasAttribute('data-nowash'), light:(el.dataset.light || '0.5,0.5').split(',').map(Number), ptr:null,
+shows:[...el.querySelectorAll('[data-show],[data-v]')].map(e => ({ e, r:(e.dataset.show || e.dataset.v).split(',').map(Number), v:!!e.dataset.v })),
+rooms:[...el.querySelectorAll('.room')].map(r => ({ el:r, ifr:r.querySelector('iframe'), key:r.dataset.room, src:r.dataset.src, u:(r.dataset.u || '0,1').split(',').map(Number), loaded:false, win:null, active:false, lastTop:-1 })) }));
+const hero = scenes[0], room = k => hero.rooms.find(m => m.key === k);
+const ROOM_SETUP = function(w, key, HIDE, remote){
+if (key === 'hall') try { const q = sel => w.document.querySelector(sel), set = (sel, html) => { const e = q(sel); if (e) e.innerHTML = html; };
+set('#hero h1', 'Un museo<br>of light.'); set('#hero p', 'Museo de Arte · three rooms, from Antiquity to the 19th century'); set('#cue', 'Desplázate para entrar<i></i>');
+set('#cap1 h2', 'At the heart of the Hall, a shard of light is waiting.'); set('#cap1 p', 'Each room holds a piece of it');
+set('#cap2 h2', 'It dives. Follow it.'); set('#cap2 p', 'Under the water, the first room');
+w.document.documentElement.lang = 'en'; w.document.head.insertAdjacentHTML('beforeend', '<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,200;0,300;0,400;1,300&family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">'); } catch(e){}
+try { w.document.head.insertAdjacentHTML('beforeend', key === 'hall' ? '<style>:root{--serif:"Spectral",Georgia,serif!important;--mono:"Hanken Grotesk",system-ui,sans-serif!important}.ui.mark,.ui.where,.ui.hero,.ui.cue{display:none!important}.ui.hero p,.ui.cue{font-family:"Hanken Grotesk",system-ui,-apple-system,sans-serif!important;letter-spacing:.02em!important;font-size:14px!important}@media (max-width:700px){.ui.cue{display:none!important}}</style>' : HIDE); } catch(e){}
+if (remote){ const raf = w.requestAnimationFrame.bind(w); w.requestAnimationFrame = cb => !w.__paused ? raf(cb) : w.setTimeout(() => w.requestAnimationFrame(cb), 200); }
+};
+/* inside a sandboxed host (Aura shows the page in a frame without allow-same-origin) each room has its own opaque origin:
+it is then driven by message through a stand-in window that keeps the same shape as the real one */
+function remoteWin(r){
+const st = { sh:1, ih:innerHeight, ready:false, sc:false }, last = {};
+const post = m => { try { r.ifr.contentWindow.postMessage(Object.assign({ __lum:1 }, m), '*'); } catch(e){} };
+addEventListener('message', e => { const d = e.data; if (e.source !== r.ifr.contentWindow || !d || d.__lum !== 1) return;
+if (d.t === 'state') Object.assign(st, d); else if (d.t === 'scHover' && window.__scHover) window.__scHover(d.i); else if (d.t === 'scPick' && window.__scPick) window.__scPick(d.i); });
+const sc = { target:i => { if (last.tg !== i){ last.tg = i; post({ t:'call', path:'__sc.target', args:[i] }); } },
+approach:p => { p = Math.round(p * 1000) / 1000; if (last.ap !== p){ last.ap = p; post({ t:'call', path:'__sc.approach', args:[p] }); } },
+exit:p => { p = Math.round(p * 1000) / 1000; if (last.ex !== p){ last.ex = p; post({ t:'call', path:'__sc.exit', args:[p] }); } },
+dim:p => { p = Math.round(p * 1000) / 1000; if (last.dm !== p){ last.dm = p; post({ t:'call', path:'__sc.dim', args:[p] }); } } };
+const base = { __remote:true, post, document:{ documentElement:{ get scrollHeight(){ return st.sh; } } },
+get innerHeight(){ return st.ih; }, get __ready(){ return st.ready; }, get __sc(){ return st.sc ? sc : null; }, scrollTo:(x, y) => post({ t:'scroll', y }) };
+return new Proxy(base, { set(o, k, v){ if (last[k] !== v){ last[k] = v; post({ t:'set', k, v }); } return true; } });
+}
+/* the room runs in the background until it has drawn itself (shaders compiled, textures up), then the still over it dissolves */
+function live(r){ const t0 = performance.now();
+const tick = () => { let ok = false; try { ok = !!(r.win && r.win.__ready); } catch(e){}
+if (ok || performance.now() - t0 > 20000) setTimeout(() => { r.warm = true; r.el.classList.add('live'); }, 1200); else setTimeout(tick, 150); };
+tick(); }
+function load(r){
+if (r.ifr.src) return;
+r.ifr.addEventListener('load', () => {
+let w = r.ifr.contentWindow, remote = false; try { void w.document.body; } catch(e){ remote = true; }
+if (remote){ const rw = remoteWin(r); r.win = rw; rw.__noNav = true; rw.post({ t:'run', src:ROOM_SETUP.toString(), args:[r.key, HIDE, true] }); r.loaded = true; r.lastTop = -1; live(r); return; }
+r.win = w; w.__noNav = true;
+ROOM_SETUP(w, r.key, HIDE, false);
+const raf = w.requestAnimationFrame.bind(w);   // hold the room while it is out of sight
+w.requestAnimationFrame = cb => (r.active || !r.warm) ? raf(cb) : w.setTimeout(() => w.requestAnimationFrame(cb), 200);
+r.loaded = true; r.lastTop = -1;
+live(r);
+});
+r.ifr.src = r.src;
+}
+load(room('entree'));
+setTimeout(() => load(room('galerie')), 1800);     // the Gallery waits behind the hall door,
+setTimeout(() => load(room('sculpture')), 5000);   // and the Antiquities Room behind the great landscape
+/* ---------- the hero's path, in vh of scroll ----------
+hall walk 0–500 (the hall's own veil is black by 500) · the antiques fade in 520–575 · look round, click a painting · 700–800 the camera
+goes round the statue to the chosen painting · dip to black 785–838 · the painting alone on its wall: walk up, blow, tear, through
+(toile U0 = (v − 840) / 1150) · the gallery behind the hole, walked 1139–1600 · limewash 1600–1650 */
+const V_TOILE = 840, K_TOILE = 1150, V_GAL = 1139, V_GAL_END = 1600, V_PICK = 1150;
+/* then, from the end of the gallery: 1600–1700 the camera dives into the great landscape until it fills the view · 1680–1702 the
+gallery hands over to the same painting as a real canvas (toile2) · 1700–1950 the blow, the tear, through · behind it another
+painting (toile3) fills the view · 1950–2150 we step back out of it until it hangs whole on its wall · hold · limewash 2230–2300 */
+const V_DIVE = 1590, V_T2 = 1700, K_T2 = 1000, V_OUT = 1950, K_OUT = 200, V_WASH = 2230, T0T = 0.06;
+const tl2 = document.getElementById('toile2'), tl3 = document.getElementById('toile3');
+/* v29: the entrance (façade, steps, staircase, into the painting) comes first, ENT vh long; everything after keeps its numbers: vr = raw − ENT */
+const ENT = 500;
+/* v31: the hall door opens onto the Gallery; the great landscape at its far end tears open onto the Antiquities Room; a painting there
+tears open onto Puerto al Atardecer, which we step back from. One linear axis n (vh of scroll past the hall door, negative on the
+staircase); each piece keeps its old clock through a fixed offset:
+gallery and toile2   vg = n + 1139  (walk 0–461 · dive 451–541 · tear 561–811)
+Antiquities Room     vs = n − 305   (visit from 811 · approach 1005–1105 · dip 1090–1143 · the chosen painting torn 1145–1495)
+toile3              vo = n + 455   (behind the chosen painting from 1145 · stepped back from 1495–1695 · held to the end) */
+const OG = 1139, OS = -305, OO = 455, N_SC = 811, N_T3 = 1145;
+/* v37: the Antiquities Room is the last room. Its paintings are no longer doors: from vs 700 the camera goes round the statue and out
+through the opening behind her, across the antechamber and into the dark of its far doorway, which is the page's own dark
+(vs 700–875 · n 1005–1180); the overlay of the same colour only seals it (n 1168–1190); the hero ends at n 1195 and the rest of the page follows */
+const V_EXIT = 700, K_EXIT = 175, N_WASH = 1186;
+/* v40: the doorway is a window onto the next section. #salles overlaps the hero's last screen (margin -100svh), held at the top of the
+viewport while the camera walks to the door, cut to the doorway's outline on screen and set back behind it in true perspective
+(a page 6 m beyond the door); through the door it is full size, and the page goes on from there */
+const sal = document.getElementById('salles'), say = sal.querySelector('.say'), BEYOND = 6;
+function portal(n, S, on){
+const H = innerHeight, W = innerWidth, top0 = hero.el.getBoundingClientRect().bottom - hero.stage.offsetHeight;
+if (top0 <= 0.5){ if (sal.classList.contains('thru')){ sal.classList.remove('thru'); sal.style.clipPath = sal.style.transform = sal.style.transformOrigin = sal.style.opacity = ''; } return; }
+sal.classList.add('thru');
+let D = on && S && S.door ? S.door() : null;
+if (n > N_WASH - 4) D = { full: true, d: 0 };
+sal.style.opacity = D && D.full ? sm((n - N_WASH + 4) / 12).toFixed(3) : '';
+if (!D){ sal.style.clipPath = 'inset(0 0 100% 0)'; sal.style.transformOrigin = '0 0'; sal.style.transform = `translateY(${(-top0).toFixed(1)}px)`; return; }
+let ox = W / 2, oy = H / 2, dw = W; const pts = [];
+if (!D.full){ let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
+for (let i = 0; i < 8; i += 2){ const x = (D.p[i] + 1) / 2 * W, y = (1 - D.p[i + 1]) / 2 * H; pts.push([x, y]);
+x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+ox = clamp((x0 + x1) / 2, 0, W); oy = clamp((y0 + y1) / 2, 0, H); dw = x1 - x0;
+if (D.c){ pts.length = 0; for (let i = 0; i + 1 < D.c.length; i += 2) pts.push([(D.c[i] + 1) / 2 * W, (1 - D.c[i + 1]) / 2 * H]);
+if (pts.length < 3) pts.push([ox, oy], [ox, oy], [ox, oy]); } }
+const k = Math.min(BEYOND / (BEYOND + Math.max(0, D.d)), say && !D.full ? dw * 0.9 / Math.max(1, say.offsetWidth) : 1);
+let fx = ox; if (say){ let e = say, x = 0; while (e && e !== sal){ x += e.offsetLeft; e = e.offsetParent; } if (e === sal) fx = x + say.offsetWidth / 2; }
+const tx = D.full ? 0 : -k * (fx - ox) * (1 - sm((dw - 0.35 * W) / (0.65 * W)));
+sal.style.clipPath = D.full ? 'none' : `polygon(${pts.map(([x, y]) => `${(ox + (x - ox - tx) / k).toFixed(1)}px ${(oy + (y - oy) / k).toFixed(1)}px`).join(',')})`;
+sal.style.transformOrigin = `${ox.toFixed(1)}px ${oy.toFixed(1)}px`;
+sal.style.transform = `translateY(${(-top0).toFixed(1)}px) translateX(${tx.toFixed(1)}px) scale(${k.toFixed(4)})`;
+}
+const heroScroll = () => hero.el.offsetHeight - innerHeight, vOf = u => u * heroScroll() / innerHeight * 100 - ENT,
+posOf = n => (n + ENT) / (vOf(1) + ENT);
+let chosen = -1, passed = false;
+const sc = () => { const m = room('sculpture'); return m.loaded && m.win && m.win.__sc && m.win.__ready ? m.win.__sc : null; };
+function choose(i){ chosen = i; const S = sc(); if (S) S.target(i); if (window.__toileSet) window.__toileSet(i);
+const n = document.querySelector('#capToile .nm'); if (n && window.__toilePaints) n.textContent = window.__toilePaints[i]; }
+window.__scHover = () => {};
+let auto = null;
+window.__scPick = () => {};
+let toileShown = false;
+function heroTick(u, onScreen){
+const n = vOf(u), vg = n + OG, vs = Math.max(506, n + OS), vo = n + OO, S = sc(), E = room('entree'), C = room('sculpture'), G = room('galerie');
+const vis = { entree:onScreen && n < 2, galerie:onScreen && n > -40 && vg < 1700, sculpture:onScreen && n > 540 };
+for (const m of hero.rooms){ m.el.style.visibility = vis[m.key] ? 'visible' : 'hidden'; m.active = vis[m.key]; if (m.win) m.win.__paused = !vis[m.key]; }
+hero.stage.classList.add('shade');
+hero.ptr = n < -6 ? E : n < 451 ? G : n > N_SC && vs < V_EXIT ? C : null;
+if (E.loaded && vis.entree){ try { const top = WALK.entree(E.win, clamp((n + ENT) / (ENT - 8), 0, 1)); if (Math.abs(top - E.lastTop) > 0.5){ E.win.scrollTo(0, top); E.lastTop = top; } } catch(e){} }
+E.el.style.opacity = (n < 0 && !G.loaded ? 1 : 1 - sm((n + 8) / 9)).toFixed(3);   // held until the room behind is there
+if (G.loaded && vis.galerie){ try { const top = WALK.galerie(G.win, clamp(vg - OG, 0, V_GAL_END - V_GAL) / (V_GAL_END - V_GAL)); if (Math.abs(top - G.lastTop) > 0.5){ G.win.scrollTo(0, top); G.lastTop = top; } } catch(e){} }
+if (G.win) try { G.win.__dive = clamp((vg - V_DIVE) / (1680 - V_DIVE), 0, 1); if (window.__toile2 && window.__toile2.__toileFrac) G.win.__diveFx = window.__toile2.__toileFrac[0]; } catch(e){}
+const T2 = window.__toile2, T3 = window.__toile3, live = onScreen && vg > 1670 && n < N_SC + 60;
+const U2 = !live ? -1 : vg < V_T2 ? T0T : T0T + (vg - V_T2) / K_T2;
+tl2.style.opacity = sm((vg - 1679) / 20).toFixed(3);
+C.el.style.transform = `scale(${(1 + 0.2 * sm((U2 - 0.16) / 0.13) * (1 - sm((U2 - 0.3) / 0.1))).toFixed(4)})`;
+if (T2 && T2.__toile) T2.__toile(U2);
+/* v48: no more walk round her and through a doorway: the lights go down on the goddess, and the page comes up out of the dark */
+if (S) (S.dim || S.exit)(clamp((vs - V_EXIT) / K_EXIT, 0, 1));
+portal(n, S, false);
+if (C.win) try { C.win.__fall = 1; } catch(e){}
+black.style.opacity = sm((n - 1158) / 24).toFixed(3);   // v42: the Gallery's still stands in while it loads
+black.style.background = n > 900 ? 'var(--dk)' : '';
+if (window.__toile) window.__toile(-1); if (T3 && T3.__toile) T3.__toile(-2);
+nav.classList.toggle('away', onScreen && n > 551 && n < 811);   // a painting owns the screen
+return n;
+}
+const A = 0.13, B = 0.88;   // an arch opens over [0, A]; the limewash covers the room over [B, 1]
+const black = document.getElementById('black'), nav = document.getElementById('nav');
+function tick(){
+const vh = innerHeight; let mode = 0, amt = 0, P = [0.5, 0.5], navLight = false;
+for (const s of scenes){
+const r = s.el.getBoundingClientRect(), u = -r.top / Math.max(1, r.height - vh);
+const near = r.top < vh * 2.5 && r.bottom > -vh * 1.2, onScreen = r.top < vh && r.bottom > 0;
+const shown = onScreen && (!s.enter || u >= 0) && (u < 1 || s.nowash);   // before its arch opens and after the wash, the stage is plain wall
+let v = 0;
+if (s === hero) v = heroTick(u, onScreen);
+else for (const m of s.rooms){
+if (near) load(m);
+m.el.style.visibility = shown ? 'visible' : 'hidden'; m.active = shown; if (m.win) m.win.__paused = !shown;
+if (m.loaded && shown){ try { const top = WALK[m.key](m.win, clamp((u - m.u[0]) / (m.u[1] - m.u[0]), 0, 1)); if (Math.abs(top - m.lastTop) > 0.5){ m.win.scrollTo(0, top); m.lastTop = top; } } catch(e){} }
+}
+for (const o of s.shows){ const [a, b] = o.r, x = o.v ? v : u, w = o.v ? 14 : 0.03, k = shown ? sm((x - a) / w) * (1 - sm((x - b + w) / w)) : 0; o.e.style.opacity = k.toFixed(3); o.e.style.pointerEvents = k > 0.5 ? 'auto' : 'none'; }
+if (r.top <= 0 && u <= 1){
+const b0 = s.nowash ? 2 : B;
+if (s.enter && u < A){ mode = 2; amt = sm(u / A); }
+else if (u > b0){ mode = 1; amt = sm((u - b0) / (1 - b0)); P = s.light; }
+if (r.top <= 0 && (mode === 0 || (mode === 1 && amt < 0.45) || (mode === 2 && amt > 0.55))) navLight = true;
+}
+}
+drawWash(mode, amt, P);
+nav.classList.toggle('ink', !navLight);
+nav.classList.toggle('wine', [...document.querySelectorAll('.expo,.foot')].some(e => { const r = e.getBoundingClientRect(); return r.top < 60 && r.bottom > 60; }));
+for (const sc of scrubs){ const r = sc.el.getBoundingClientRect(), k = clamp((vh * 0.88 - r.top) / (r.height + vh * 0.35), 0, 1), n = sc.words.length;
+sc.words.forEach((w, i) => w.classList.toggle('on', k * n * 1.15 > i + 0.5)); }
+pxs += (px - pxs) * 0.14; pys += (py - pys) * 0.14; peek.style.left = pxs + 'px'; peek.style.top = pys + 'px';
+wallTick(vh);
+requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+/* ---------- hand the pointer to the room under it ---------- */
+scenes.forEach(s => {
+const send = (type, e) => { const m = s.ptr || s.rooms.find(m => m.active && m.loaded); if (!m || !m.loaded) return;
+if (m.win && m.win.__remote){ m.win.post({ t:'ev', type, x:e.clientX, y:e.clientY, pid:e.pointerId || 1, ptype:e.pointerType || 'mouse', button:e.button || 0, buttons:e.buttons || 0 }); return; }
+try { const w = m.win, c = w.document.getElementById('gl') || w.document.querySelector('canvas');
+const Ev = type === 'dblclick' ? w.MouseEvent : w.PointerEvent;
+c.dispatchEvent(new Ev(type, { clientX:e.clientX, clientY:e.clientY, pointerId:e.pointerId || 1, pointerType:e.pointerType || 'mouse', button:e.button || 0, buttons:e.buttons || 0, bubbles:true, cancelable:true })); } catch(err){} };
+['pointermove', 'pointerdown', 'pointerup', 'pointercancel', 'dblclick'].forEach(t => s.stage.addEventListener(t, e => {
+if (e.target.closest && e.target.closest('a,button')) return;
+if (t === 'pointerdown' && s.el.hasAttribute('data-look')){ s.stage.classList.add('drag'); try { s.stage.setPointerCapture(e.pointerId); } catch(err){} }
+if (t === 'pointerup' || t === 'pointercancel') s.stage.classList.remove('drag');
+send(t, e); }));
+s.stage.addEventListener('pointerleave', e => send('pointerleave', e));
+});</script>
+<script type="importmap">{"imports":{
+  "three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+  "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+}}</script>
+<script type="module" src="landing-toile.js?v=18"></script>
+<script type="module" src="landing-toile.js?v=18&id=toile2&set=galerie&p=0"></script>
+<script type="module" src="landing-toile.js?v=18&id=toile3&set=galerie&p=1&back=1"></script>
+<script>/* the menu: the veil and the rail, the names rising line by line, the frame lowered on its wires; pointing at a name rehangs the frame */
+(() => {
+const B = document.getElementById('menuB'), P = document.getElementById('hang'), veil = P.querySelector('.veil'), rail = P.querySelector('.rail');
+const lis = [...P.querySelectorAll('.mlist li')], names = lis.map(l => l.querySelector('b')), hung = P.querySelector('.hung'), fr = P.querySelector('.fr');
+const cv = P.querySelector('.cv'), imgs = [...cv.querySelectorAll('img')], cartel = P.querySelector('.mcart'), [L1, L2] = P.querySelectorAll('.wires line'), hook = P.querySelector('.wires circle'), info = P.querySelector('.minfo');
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches, ease = t => 1 - Math.pow(1 - t, 3), io = t => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2, cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+let open = false, t0 = 0, raf = 0, kb = false, cur = -1, front = 0;
+lis.forEach(l => { const im = new Image(); im.src = l.dataset.img; });   // the canvases are ready before they are needed
+function hang(i){ if (i === cur) return; cur = i; const l = lis[i];
+lis.forEach((x, k) => x.classList.toggle('on', k === i));
+front = 1 - front; imgs[front].src = l.dataset.img; imgs[front].classList.add('on'); imgs[1 - front].classList.remove('on');
+cv.style.height = (cv.offsetWidth / +l.dataset.ar).toFixed(1) + 'px';
+cartel.classList.add('sw'); clearTimeout(hang.tm); hang.tm = setTimeout(() => { cartel.querySelector('b').textContent = l.dataset.t; cartel.querySelector('span').textContent = l.dataset.c; cartel.classList.remove('sw'); }, 220); }
+function frame(now){
+const T = RM ? 9 : window.__mt ?? (now - t0) / 1000;
+let v, r, f, inf, busy;
+if (open){ v = ease(cl(T / 0.35)); r = ease(cl((T - 0.05) / 0.45)); f = ease(cl((T - 0.2) / 0.65)); inf = ease(cl((T - 0.45) / 0.45)); busy = T < 1.1;
+names.forEach((n, i) => { const k = ease(cl((T - 0.12 - i * 0.06) / 0.6)); n.style.transform = `translateY(${(110 * (1 - k)).toFixed(2)}%)`; }); }
+else { v = 1 - io(cl((T - 0.2) / 0.3)); r = 1 - io(cl((T - 0.1) / 0.3)); f = 1 - io(cl(T / 0.4)); inf = 1 - cl(T / 0.2); busy = T < 0.55;
+names.forEach((n, i) => { const k = io(cl((T - i * 0.03) / 0.32)); n.style.transform = `translateY(${(-110 * k).toFixed(2)}%)`; }); }
+veil.style.opacity = v.toFixed(3); rail.style.transform = `scaleX(${r.toFixed(4)})`; info.style.opacity = inf.toFixed(3);
+const drop = parseFloat(getComputedStyle(fr).marginTop) || 90, fh = fr.offsetHeight, y = -(1 - f) * (fh + drop + 20);
+fr.style.transform = `translateY(${y.toFixed(1)}px)`; cartel.style.transform = `translateY(${y.toFixed(1)}px)`; cartel.style.opacity = f > 0.9 ? '' : 0;
+const w = hung.offsetWidth, hx = w / 2, ins = w * 0.14, yb = drop + y;
+fr.style.clipPath = `inset(${Math.max(0, -yb).toFixed(1)}px 0 0 0)`;
+for (const [ln, x2] of [[L1, ins], [L2, w - ins]]){ ln.setAttribute('x1', hx); ln.setAttribute('y1', 1.5); ln.setAttribute('x2', x2); ln.setAttribute('y2', Math.max(1.5, yb).toFixed(1)); ln.style.opacity = yb > 2 ? '' : 0; }
+hook.setAttribute('cx', hx); hook.setAttribute('cy', 1.5); hook.style.opacity = r > 0.97 ? 1 : 0;
+if (!open && !busy){ P.hidden = true; document.documentElement.classList.remove('menu-open'); raf = 0; return; }
+if (open && !busy && !RM && window.__mt === undefined){ raf = 0; return; }
+raf = requestAnimationFrame(frame);
+}
+function set(o){ if (o === open) return; open = o; t0 = performance.now(); B.setAttribute('aria-expanded', o); B.querySelector('.mb-t').textContent = o ? 'Cerrar' : 'Menu';
+if (o){ P.hidden = false; document.documentElement.classList.add('menu-open'); const td = document.getElementById('today'); if (td) document.getElementById('mToday').textContent = td.textContent;
+cur = -1; hang(0); if (kb) setTimeout(() => lis[0].querySelector('a').focus({ preventScroll:true }), 500); }
+if (!raf) raf = requestAnimationFrame(frame); }
+window.__menuTick = () => { if (!raf) raf = requestAnimationFrame(frame); };
+B.addEventListener('click', e => { kb = e.detail === 0; set(!open); });
+lis.forEach((l, i) => { l.addEventListener('pointerenter', () => hang(i)); l.querySelector('a').addEventListener('focus', () => hang(i)); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && open){ set(false); B.focus(); } });
+P.addEventListener('click', e => { if (e.target.closest('a') || !e.target.closest('.mlist,.hung,.minfo')) set(false); });
+addEventListener('wheel', e => { if (open) e.preventDefault(); }, { passive:false });
+addEventListener('touchmove', e => { if (open) e.preventDefault(); }, { passive:false });
+window.__menu = set;
+})();</script>
+<script>/* v38: the band moves only while the page scrolls (and in the direction it scrolls); the ghost title drifts slower than the
+paintings; the wordmark rises when the foot comes into view */
+(() => {
+const mq = document.querySelector('.mq-t'), ghost = document.querySelector('.expo-ghost'), ex = document.getElementById('exposition'), bm = document.querySelector('.bigmark');
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let x = 0, ly = scrollY, v = 0;
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold:.35 });
+io.observe(bm);
+function f(){
+const dy = scrollY - ly; ly = scrollY; v += (dy - v) * 0.12;
+if (!RM){ const w = mq.scrollWidth / 3; x = (x - v * 0.45) % w; if (x > 0) x -= w; mq.style.transform = `translateX(${x.toFixed(1)}px)`;
+const r = ex.getBoundingClientRect(), u = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight)));
+ghost.style.transform = `translate(${(innerWidth * 0.08 - u * (ghost.offsetWidth - innerWidth * 0.6)).toFixed(1)}px,-50%)`; }
+requestAnimationFrame(f);
+}
+requestAnimationFrame(f);
+})();</script>
+</body>
+</html>
